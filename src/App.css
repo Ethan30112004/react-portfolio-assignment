@@ -36,3 +36,221 @@
     transform: rotate(360deg);
   }
 }
+.active {
+  color: #ff6600;
+  font-weight: bold;
+}
+*{ box-sizing: border-box; }
+body{ margin:0; font-family: Arial, Helvetica, sans-serif; background:#f7f7f7; color:#222; }
+main{ max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+/* NAVBAR */
+.topHeader{
+  background:#000;
+  color:#fff;
+  text-align:center;
+  padding:14px;
+  font-size:24px;
+  font-weight:700;
+}
+.logo{
+  width:45px;
+  height:45px;
+  object-fit:contain;
+}
+/* NAVBAR */
+.navBar ul{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  background:#3a2f2f;
+}
+
+.navBar .brand{ margin-right:auto; padding:10px 15px; }
+
+.brandLink{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  text-decoration:none;
+  color:#fff;
+}
+
+.brandText{ font-weight:700; letter-spacing:0.3px; }
+
+/* NAV LINKS */
+.navBar li a {
+  position: relative;
+  display: block;
+  padding: 18px 16px;
+  color: #f5f5f5;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.navBar li a:hover {
+  color: #ffffff;
+}
+
+/* ==== CONG CONG UNDERLINE ==== */
+.navBar li a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  width: 0%;
+  height: 3px;
+  background: #f6b04e;
+  border-radius: 20px;
+  transform: translateX(-50%);
+  transition: width 0.3s ease;
+}
+
+/* Khi hover */
+.navBar li a:hover::after {
+  width: 60%;
+}
+
+/* Khi active */
+.navBar li a.active::after {
+  width: 60%;
+}
+
+/* HEADER */
+.pageTitle{
+  margin:0;
+  padding:14px 10px;
+  text-align:center;
+  background:#0b0b0b;
+  color:#fff;
+}
+
+/* HERO */
+.hero{
+  background:#fff;
+  padding:28px;
+  border-radius:14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+.hero h2{ margin-top:0; font-size: 28px; }
+.btn{
+  display:inline-block;
+  margin-top:12px;
+  padding:10px 14px;
+  background:#0b0b0b;
+  color:#fff;
+  text-decoration:none;
+  border-radius:10px;
+}
+.btn:hover{ opacity:0.9; }
+
+/* GRID CARDS */
+.grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 16px;
+}
+.card{
+  background:#fff;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+.card img{ width:100%; height:180px; object-fit:cover; }
+.card .content{ padding:14px; }
+.card h3{ margin:0 0 8px 0; }
+.tag{ display:inline-block; padding:4px 8px; border-radius:999px; background:#eee; font-size:12px; }
+
+/* ABOUT */
+.aboutWrap{
+  display:grid;
+  grid-template-columns: 280px 1fr;
+  gap: 18px;
+  margin-top: 16px;
+}
+.profileImg{
+  width:100%;
+  border-radius:14px;
+  object-fit:cover;
+  height: 320px;
+}
+
+/* CONTACT */
+.contactWrap{
+  display:grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 16px;
+  margin-top:16px;
+}
+.panel{
+  background:#fff;
+  border-radius:14px;
+  padding:16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+form label{ display:block; margin-top:10px; font-weight:600; }
+form input, form textarea{
+  width:100%;
+  padding:10px;
+  margin-top:6px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  outline:none;
+}
+form textarea{ min-height:110px; resize:vertical; }
+form button{
+  margin-top:12px;
+  padding:10px 14px;
+  border:none;
+  border-radius:10px;
+  background:#0b0b0b;
+  color:#fff;
+  cursor:pointer;
+}
+form button:hover{ opacity:0.9; }
+
+/* RESPONSIVE */
+@media (max-width: 900px){
+  .grid{ grid-template-columns: 1fr; }
+  .aboutWrap{ grid-template-columns: 1fr; }
+  .contactWrap{ grid-template-columns: 1fr; }
+  .navBar ul{ flex-wrap: wrap; }
+}
+:root{
+  --bg: #f7f7f7;
+  --text: #222;
+  --dark: #0b0b0b;
+  --nav: #3a2f2f;
+  --hover: rgb(128, 94, 94);
+  --accent: #f6b04e;
+  --cardShadow: 0 6px 18px rgba(0,0,0,0.08);
+  --radius: 14px;
+}
+
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+.hidden{ display:none; }
+.mb-16{ margin-bottom:16px; }
+.btn{
+  display:inline-block;
+  padding:10px 18px;
+  background:#000;
+  color:#fff;
+  border-radius:8px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#f6b04e;
+  color:#000;
+}

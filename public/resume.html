@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume - Ethan Nguyen</title>
+  <style>
+    body{ font-family: Arial, Helvetica, sans-serif; margin:0; background:#f3f3f3; }
+    .page{ max-width: 900px; margin: 24px auto; background:#fff; padding: 28px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); border-radius: 12px;}
+    h1{ margin:0; font-size: 32px; }
+    .top{ display:flex; justify-content: space-between; gap: 16px; margin-top: 8px; flex-wrap: wrap;}
+    .muted{ color:#666; }
+    h2{ margin: 18px 0 10px; font-size: 18px; border-bottom: 2px solid #111; padding-bottom: 6px; }
+    ul{ margin: 8px 0 0 18px; }
+    .twoCol{ display:grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .pill{ display:inline-block; padding: 4px 10px; border-radius: 999px; background:#eee; margin: 4px 6px 0 0; font-size: 13px; }
+    .item{ margin-bottom: 12px; }
+    .titleLine{ display:flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .bold{ font-weight:700; }
+    @media print{
+      body{ background:#fff; }
+      .page{ box-shadow:none; margin:0; border-radius:0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>Ethan Nguyen</h1>
+    <div class="top muted">
+      <div>
+        Toronto, ON • Open to Internship / Co-op<br/>
+        Email: mnguy183@my.centennialcollege.ca • Phone: 647-898-4428
+      </div>
+      <div>
+        GitHub: https://github.com/Ethan30112004<br/>
+        LinkedIn: linkedin.com/in/ethan-nguy
+      </div>
+    </div>
+
+    <h2>Summary</h2>
+    <p>
+      Student developer with hands-on experience building responsive websites using HTML, CSS, and JavaScript.
+      Strong interest in software engineering, clean code, and user-focused design. Comfortable working in teams,
+      writing clear documentation, and learning new technologies quickly.
+    </p>
+
+    <div class="twoCol">
+      <div>
+        <h2>Technical Skills</h2>
+        <div>
+          <span class="pill">HTML</span>
+          <span class="pill">CSS</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">C#</span>
+          <span class="pill">SQL</span>
+          <span class="pill">Git/GitHub</span>
+        </div>
+        <div style="margin-top:8px;">
+          <span class="pill">VS Code</span>
+          <span class="pill">Windows</span>
+          <span class="pill">Basic Linux</span>
+        </div>
+
+        <h2>Education</h2>
+        <div class="item">
+          <div class="titleLine">
+            <div class="bold">Centennial College</div>
+            <div class="muted">Toronto, ON</div>
+          </div>
+          <div class="muted">Diploma/Program: Software (Student)</div>
+          <div class="muted">Relevant Coursework: Web Development, C#, Database Concepts, Requirements Engineering</div>
+        </div>
+      </div>
+
+      <div>
+        <h2>Projects</h2>
+
+        <div class="item">
+          <div class="titleLine">
+            <div class="bold">Personal Portfolio Website</div>
+            <div class="muted">HTML/CSS/JS</div>
+          </div>
+          <ul>
+            <li>Built a 5-page portfolio site with navigation, custom logo, and responsive layout.</li>
+            <li>Implemented a contact form that captures user input and redirects back to Home.</li>
+            <li>Version-controlled changes using GitHub commits and deployed to a cloud host.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="titleLine">
+            <div class="bold">Automatic Timetable System (ATS)</div>
+            <div class="muted">Requirements / Docs</div>
+          </div>
+          <ul>
+            <li>Developed functional requirements and use cases for scheduling student-advisor appointments.</li>
+            <li>Focused on conflict prevention (no double-booking) and appointment history tracking.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="titleLine">
+            <div class="bold">Book Ordering App</div>
+            <div class="muted">C#</div>
+          </div>
+          <ul>
+            <li>Created a simple UI to select items and calculate totals using classes and events.</li>
+            <li>Improved code readability with meaningful variable names and comments.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h2>Experience</h2>
+    <p class="muted">
+      If you do not have work experience yet, you can include teamwork experience from projects:
+    </p>
+    <ul>
+      <li>Collaborated in group projects: planning, task sharing, and integrating code/documentation.</li>
+      <li>Practiced version control with GitHub and maintained readable code with comments.</li>
+    </ul>
+
+    <h2>Additional</h2>
+    <ul>
+      <li>Strong communication skills (documentation, presentations, teamwork).</li>
+      <li>Quick learner; comfortable adapting to new tools and requirements.</li>
+    </ul>
+  </div>
+</body>
+</html>
